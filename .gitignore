@@ -1,0 +1,28 @@
+# メモファイル
+memo_*
+
+# TeX 中間ファイル
+*.aux
+*.log
+*.dvi
+*.bbl
+*.blg
+*.ilg
+*.idx
+*.toc
+*.ind
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+
+# 一時ファイル
+tmp.*
+
+# OS・エディタ関連
+.DS_Store
+Thumbs.db
+.vscode/
